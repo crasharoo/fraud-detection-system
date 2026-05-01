@@ -1,0 +1,22 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>4.0.6</version> <!-- or latest -->
+        <relativePath/>
+    </parent>
+
+    <groupId>com.fraud.detection</groupId>
+    <artifactId>fraud-detection-system</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>common</module>
+        <module>transcation-service</module>
+        <module>fraud-detection-service</module>
+        <module>alert-service</module>
+    </modules>
+</project>

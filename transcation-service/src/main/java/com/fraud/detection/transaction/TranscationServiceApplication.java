@@ -1,0 +1,13 @@
+package com.fraud.detection.transaction;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class TranscationServiceApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(TranscationServiceApplication.class, args);
+	}
+
+}
